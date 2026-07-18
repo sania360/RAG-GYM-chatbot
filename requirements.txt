@@ -1,0 +1,36 @@
+# ==============================================================================
+# Gym Business RAG Chatbot — Python Dependencies
+# Tested on Python 3.11+
+# ==============================================================================
+
+# --- Core LangChain stack ---
+langchain==0.3.7
+langchain-community==0.3.7
+langchain-huggingface==0.1.2
+langchain-chroma==0.1.4
+langchain-text-splitters==0.3.2
+
+# --- Vector store ---
+chromadb==0.5.20
+
+# --- Embeddings ---
+sentence-transformers==3.3.1
+huggingface-hub==0.26.2
+
+# --- LLM (Hugging Face Inference API) ---
+requests==2.32.3
+
+# --- PDF processing ---
+pypdf==5.1.0
+
+# --- Frontend ---
+streamlit==1.40.1
+
+# --- Utilities ---
+python-dotenv==1.0.1
+tiktoken==0.8.0
+numpy==1.26.4
+pandas==2.2.3
+
+# --- Optional: for Google Colab compatibility / nicer notebooks ---
+ipywidgets==8.1.5
